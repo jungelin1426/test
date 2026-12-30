@@ -1,0 +1,6 @@
+{
+  "name": "대학로 뮤지컬 온톨로지 아카이브",
+  "description": "중소극장 뮤지컬의 관객 신뢰와 시장 지속 가능성을 분석하는 Neo4j 지식그래프 탐색·질의·비교 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

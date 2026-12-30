@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", Georgia, serif;
+  --font-sans: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F3F1EC;
+  --color-line: #E6E3DC;
+  --color-line-strong: #CFCAC0;
+  --color-ink: #181715;
+  --color-ink-secondary: #52504B;
+  --color-ink-muted: #75726B;
+
+  --color-show: #9E2A2B;
+  --color-show-soft: #F9EFEF;
+  --color-company: #2D6A4F;
+  --color-company-soft: #EEF5F1;
+  --color-venue: #2B4C7E;
+  --color-venue-soft: #EEF2F7;
+  --color-tier: #9C6B1E;
+  --color-tier-soft: #F9F4EA;
+  --color-deal: #6B4C6E;
+  --color-deal-soft: #F5F0F6;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
